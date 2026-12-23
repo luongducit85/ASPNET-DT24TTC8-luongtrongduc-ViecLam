@@ -1,0 +1,55 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeFile="MasterPage.master.cs" Inherits="MasterPage" %>
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <title>Website Tuyển Dụng Việc Làm Trực Tuyến</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f6f9; }
+        .main-table { width: 960px; margin: 0 auto; background: #fff; border-collapse: collapse; }
+        .header { background-color: #0056b3; color: white; padding: 15px; text-align: center; }
+        .menu-cell { width: 200px; background-color: #f2f7fb; vertical-align: top; padding: 10px; }
+        .content-cell { width: 560px; vertical-align: top; padding: 15px; }
+        .right-cell { width: 200px; background-color: #f2f7fb; vertical-align: top; padding: 10px; text-align: center; }
+        .footer { background-color: #0056b3; color: white; text-align: center; padding: 10px; font-size: 13px; }
+    </style>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <table class="main-table" border="1">
+            <!-- Dòng 1: Banner -->
+            <tr>
+                <td colspan="3" class="header">
+                    <h1>CỔNG THÔNG TIN VIỆC LÀM TRỰC TUYẾN</h1>
+                    <marquee behavior="scroll" direction="left" onmouseover="this.stop()" onmouseout="this.start()">
+                        Chào mừng bạn đến với hệ thống tuyển dụng trực tuyến - Cập nhật việc làm mới mỗi ngày!
+                    </marquee>
+                </td>
+            </tr>
+            <!-- Dòng 2: Menu | Content | AdRotator -->
+            <tr>
+                <td class="menu-cell">
+                    <h3>DANH MỤC</h3>
+                    <asp:SiteMapDataSource ID="SiteMapDataSource1" runat="server" ShowStartingNode="false" />
+                    <asp:Menu ID="Menu1" runat="server" DataSourceID="SiteMapDataSource1" Orientation="Vertical" StaticDisplayLevels="1">
+                        <StaticMenuItemStyle ForeColor="#0056b3" VerticalPadding="6px" Font-Bold="true" />
+                    </asp:Menu>
+                </td>
+                <td class="content-cell">
+                    <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                    </asp:ContentPlaceHolder>
+                </td>
+                <td class="right-cell">
+                    <h4>QUẢNG CÁO</h4>
+                    <asp:AdRotator ID="AdRotator1" runat="server" AdvertisementFile="~/Ads.xml" Width="180px" />
+                </td>
+            </tr>
+            <!-- Dòng 3: Footer -->
+            <tr>
+                <td colspan="3" class="footer">
+                    Copyright &copy; 2026 - Đồ án Chuyên đề ASP.NET (Mã học phần: 220064)
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
