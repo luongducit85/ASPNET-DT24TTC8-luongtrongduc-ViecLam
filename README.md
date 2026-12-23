@@ -5,7 +5,8 @@
 - **Họ và tên:** Lương Trọng Đức
 - **Lớp:** DT24TTC8
 - **MSSV** 170124973
-- **SĐT** 0973788357  
+- **SĐT** 0973788357
+- **Email** duclt040985@tvu-onschool.edu.vn
 - **Giảng viên hướng dẫn:** TS. Đoàn Phước Miền
 - **Tên đề tài:** Website Tuyển dụng Việc làm Trực tuyến (**VIECLAM**)
 - **Thời gian thực hiện:** 20/12/2026 – 28/02/2027
