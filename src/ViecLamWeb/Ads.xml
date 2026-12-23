@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Advertisements>
+  <Ad>
+    <ImageUrl>~/images/ad1.jpg</ImageUrl>
+    <NavigateUrl>~/Default.aspx</NavigateUrl>
+    <AlternateText>Cơ hội việc làm IT hấp dẫn</AlternateText>
+    <Impressions>50</Impressions>
+    <Keyword>IT</Keyword>
+  </Ad>
+  <Ad>
+    <ImageUrl>~/images/ad2.jpg</ImageUrl>
+    <NavigateUrl>~/JobRegister.aspx</NavigateUrl>
+    <AlternateText>Tạo hồ sơ ngay - Nhận việc liền tay</AlternateText>
+    <Impressions>50</Impressions>
+    <Keyword>Job</Keyword>
+  </Ad>
+</Advertisements>
