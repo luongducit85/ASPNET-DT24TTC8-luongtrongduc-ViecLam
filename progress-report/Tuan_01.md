@@ -1,6 +1,8 @@
 # BÁO CÁO TIẾN ĐỘ TUẦN 1 (21/12/2026 - 27/12/2026)
 
 - **Sinh viên thực hiện:** Lương Trọng Đức
+- **MSSV**  170124973
+- **SĐT** 0973788357
 - **Lớp:** DT24TTC8
 - **Đề tài:** Website Tuyển dụng Việc làm Trực tuyến (VIECLAM)
 
