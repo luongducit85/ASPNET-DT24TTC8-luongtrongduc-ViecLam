@@ -4,6 +4,8 @@
 - **MSSV**  170124973
 - **SĐT** 0973788357
 - **Lớp:** DT24TTC8
+- **email** duclt040985@tvu-onschool.edu.vn
+
 - **Đề tài:** Website Tuyển dụng Việc làm Trực tuyến (VIECLAM)
 
 ## 1. Công việc đã hoàn thành
