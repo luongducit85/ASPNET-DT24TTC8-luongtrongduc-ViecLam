@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<siteMap xmlns="http://schemas.microsoft.com/AspNet/SiteMap-File-1.0">
+  <siteMapNode url="" title="Trang gốc" description="">
+    <siteMapNode url="~/Default.aspx" title="Trang chủ" description="Danh sách việc làm mới" />
+    <siteMapNode url="~/Search.aspx" title="Tìm việc làm" description="Tìm kiếm nâng cao" />
+    <siteMapNode url="~/JobRegister.aspx" title="Đăng ký ứng viên" description="Tạo hồ sơ việc làm" />
+    <siteMapNode url="~/PostJob.aspx" title="Đăng tuyển" description="Nhà tuyển dụng đăng tin" />
+    <siteMapNode url="~/AdminManage.aspx" title="Quản trị" description="Quản lý tin tuyển dụng" />
+  </siteMapNode>
+</siteMap>
